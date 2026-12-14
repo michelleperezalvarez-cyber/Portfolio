@@ -1,0 +1,160 @@
+.home-page {
+  color: #171717;
+  background: #fff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.home-page .site-nav {
+  display: block;
+  padding: 0;
+  background: #fff;
+}
+
+.home-page .site-nav > .container {
+  display: block;
+  max-width: none;
+  padding: 0;
+}
+
+.home-page .navbar-brand {
+  display: flex;
+  align-items: flex-start !important;
+  flex-direction: column;
+  gap: 2px !important;
+  margin: 0;
+  padding: 10px 28px 12px;
+  color: inherit;
+  font-size: 20px;
+  line-height: 1.2;
+}
+
+.home-page .page-kicker {
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.home-page .navbar-toggler {
+  display: none;
+}
+
+.home-page .navbar-collapse {
+  display: block !important;
+}
+
+.home-page .navbar-nav {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  width: 100%;
+  margin: 0;
+  padding: 0 12px;
+  background: #d0dbf0;
+}
+
+.home-page .navbar-nav .nav-link {
+  padding: 7px 12px;
+  color: #171717;
+  font-size: 17px;
+}
+
+.home-page .work-section {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 8px 0 0;
+}
+
+.home-page .work-section > .row {
+  display: block;
+  margin: 0;
+}
+
+.home-page .project-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  min-height: 190px;
+  margin: 0;
+  padding: 12px 4.5%;
+  gap: 5%;
+}
+
+.home-page .project-card:nth-child(even) {
+  flex-direction: row-reverse;
+  background: #d0dbf0;
+}
+
+.home-page .project-image {
+  display: block;
+  flex: 0 1 44%;
+  min-width: 0;
+}
+
+.home-page .project-image img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+}
+
+.home-page .image-index,
+.home-page .image-arrow,
+.home-page .project-type {
+  display: none;
+}
+
+.home-page .project-caption {
+  flex: 1;
+  text-align: center;
+}
+
+.home-page .project-caption h3 {
+  margin: 0 0 5px;
+  font-size: 23px;
+  font-weight: 400;
+}
+
+.home-page .project-caption p {
+  margin: 0 auto;
+  max-width: 34rem;
+  font-size: 18px;
+  line-height: 1.4;
+}
+
+.home-page .home-about,
+.home-page .contact-section {
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+.home-page .site-footer {
+  padding: 12px 0;
+}
+
+@media (max-width: 480px) {
+  .home-page .project-card {
+    min-height: 150px;
+    padding-right: 4%;
+    padding-left: 4%;
+    gap: 4%;
+  }
+
+  .home-page .project-image {
+    flex-basis: 44%;
+  }
+
+  .home-page .project-caption h3 {
+    font-size: 18px;
+  }
+
+  .home-page .project-caption p {
+    font-size: 14px;
+  }
+
+  .home-page .navbar-nav .nav-link {
+    padding-right: 7px;
+    padding-left: 7px;
+    font-size: 15px;
+  }
+}
